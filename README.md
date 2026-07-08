@@ -1,6 +1,6 @@
 # The Identity Echo Interface (Echo Chamber 9000)
 
-A Streamlit-based interactive web interface built for the **MirAI School of Technology - Virtual Summer Internship 2026 (The "AI Builder" Track)**.
+A Streamlit-based interactive web interface
 
 ## Overview
 This application collects multiple data inputs from a user (Name and Message), waits for an execution command via a transmission button, and conditionally processes that data. It demonstrates how Streamlit abstracts away HTML and JavaScript, enabling rapid frontend web development purely in Python.
@@ -28,6 +28,3 @@ This application collects multiple data inputs from a user (Name and Message), w
    ```
 
 3. Open your browser to the local URL provided in the terminal (typically `http://localhost:8501`).
-
-## Author
-MirAI School of Technology Intern
